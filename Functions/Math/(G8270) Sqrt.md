@@ -1,8 +1,13 @@
-## Input:
+# (G8270) Sqrt
+
+## Inputs
+
 | Name | ID    | Values |
 | ---- | ----- | ------ |
 | `in` | T8270 | Any    |
-## Output:
+
+## Outputs
+
 | Name  | ID    | Values |
 | ----- | ----- | ------ |
 | `out` | T8271 | Any    |

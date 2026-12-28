@@ -2,6 +2,8 @@
 
 Function reference for the Geometry Dash engine project.
 
+Browse by category using the navigation or search for a function ID or name.
+
 ## Math
 
 | Function | Inputs | Outputs |
