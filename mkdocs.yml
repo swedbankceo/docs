@@ -6,23 +6,24 @@ site_dir: site
 theme:
   name: material
   palette:
-    - scheme: default
-      primary: indigo
-      accent: teal
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: deep purple
+      accent: deep purple
       toggle:
         icon: material/brightness-7
         name: Switch to dark mode
-    - scheme: slate
-      primary: indigo
-      accent: teal
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: deep purple
+      accent: deep purple
       toggle:
         icon: material/brightness-4
         name: Switch to light mode
   features:
-    - navigation.tabs
-    - navigation.tabs.sticky
+    - navigation.instant
+    - navigation.instant.progress
     - navigation.sections
-    - navigation.path
     - navigation.top
     - navigation.tracking
     - navigation.footer
