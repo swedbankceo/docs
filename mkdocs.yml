@@ -1,0 +1,28 @@
+site_name: Geometry Dash Engine
+docs_dir: Functions
+site_dir: site
+theme:
+  name: material
+  features:
+    - navigation.sections
+    - search.suggest
+    - search.highlight
+nav:
+  - Home: index.md
+  - Math:
+      - Clamp: "Math/(G8200) Clamp.md"
+      - Wrap: "Math/(G8210) Wrap.md"
+      - Wrap Angle: "Math/(G8220) WrapAngle.md"
+      - Sin: "Math/(G8230) Sin.md"
+      - Cos: "Math/(G8240) Cos.md"
+      - Atan: "Math/(G8250) Atan.md"
+      - Atan2: "Math/(G8260) Atan2.md"
+      - Sqrt: "Math/(G8270) Sqrt.md"
+      - Random Float: "Math/(G8280) RandomFloat.md"
+      - Smooth Step: "Math/(G8290) SmoothStep.md"
+      - Min/Max: "Math/(G8300) MinMax.md"
+  - Transform:
+      - Move: "Transform/(G8000) Move.md"
+      - Scale: "Transform/(G8030) Scale.md"
+      - Rotate: "Transform/(G8060) Rotate.md"
+      - Look At: "Transform/(G8090) LookAt.md"
