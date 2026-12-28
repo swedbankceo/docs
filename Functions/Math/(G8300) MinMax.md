@@ -1,5 +1,7 @@
 # (G8300) MinMax
 
+Returns the minimum and maximum of `a` and `b`.
+
 ## Inputs
 
 | Name | ID    | Values |

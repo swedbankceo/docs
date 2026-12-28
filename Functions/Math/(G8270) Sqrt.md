@@ -1,5 +1,7 @@
 # (G8270) Sqrt
 
+Calculates the square root of `in`.
+
 ## Inputs
 
 | Name | ID    | Values |

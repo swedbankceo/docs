@@ -1,5 +1,7 @@
 # (G8250) Atan
 
+Calculates the inverse tangent of `in`.
+
 ## Inputs
 
 | Name | ID    | Values |

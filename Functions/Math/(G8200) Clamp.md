@@ -1,5 +1,7 @@
 # (G8200) Clamp
 
+Constrains `in` using bounds `a` and `b`.
+
 ## Inputs
 
 | Name | ID    | Values |
